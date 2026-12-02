@@ -1,0 +1,16 @@
+---
+title: "p8105_hw7_anh2179"
+author: "Amitra Hoq"
+date: "2026-12-02"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+```{r}
+
+```
+
